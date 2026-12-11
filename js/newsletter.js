@@ -10,7 +10,7 @@
     '<button class="jpp-x" type="button" aria-label="Close">&times;</button>'+
     '<p class="jpp-k">The Reader List</p><h2 class="jpp-t" id="jpp-t">Never miss a free book.</h2>'+
     '<p class="jpp-p">Sign up for new releases, special offers and ebook giveaways from every Jet Pack Productions author, straight to your inbox.</p>'+
-    '<div class="jpp-slot"></div><p class="jpp-n">No noise. Unsubscribe any time.</p></div>';
+    '<div class="jpp-slot"></div><p class="jpp-n">Once a month, plus deal alerts. Unsubscribe any time.</p></div>';
   document.body.appendChild(ov);
   var slot=ov.querySelector('.jpp-slot'), last=null, isOpen=false;
   function open(){ if(isOpen)return; isOpen=true; last=document.activeElement; slot.appendChild(form); ov.classList.add('open');
